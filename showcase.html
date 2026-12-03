@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Starlight Command | Deep Space Showcase</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="showcase-body">
+
+  <!-- Navigation Header -->
+  <header class="navbar">
+    <div class="logo">🚀 Starlight Command</div>
+    <nav>
+      <a href="#missions">Missions</a>
+      <a href="#game-zone">Defense Sim</a>
+      <a href="index.html" class="btn-outline">Lock Terminal</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section with Animation 1 (Floating Rocket) & Animation 2 (Pulsing Orbit Ring) -->
+  <section class="hero">
+    <div class="hero-text">
+      <span class="badge-pulse">LIVE TELEMETRY</span>
+      <h1>Exploring the Outer Rim</h1>
+      <p>Welcome aboard Commander. Review active deep-space probes, inspect planetary discoveries, and test your reflexes in the Asteroid Defense Simulator.</p>
+    </div>
+    <div class="hero-visual">
+      <div class="orbit-ring">
+        <span class="floating-rocket">🚀</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Information Cards Section with Animation 3 (3D Hover Tilt & Glow) -->
+  <section id="missions" class="cards-section">
+    <h2>Active Deep-Space Missions</h2>
+    <div class="card-grid">
+      <article class="info-card">
+        <img src="https://unsplash.com" alt="Orbital Earth view">
+        <h3>Project Horizon</h3>
+        <p>Mapping exoplanets in the habitable zone using next-generation infrared orbital arrays.</p>
+      </article>
+
+      <article class="info-card">
+        <img src="https://unsplash.com" alt="Mars surface">
+        <h3>Ares Rover Fleet</h3>
+        <p>Autonomous rovers analyzing subterranean ice deposits across the northern Martian canyons.</p>
+      </article>
+
+      <article class="info-card">
+        <img src="https://unsplash.com" alt="Deep space nebula">
+        <h3>Nebula Relay</h3>
+        <p>Quantum communication buoys transmitting zero-latency data back to Earth command.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Playable JavaScript Mini-Game Section -->
+  <section id="game-zone" class="game-section">
+    <h2>Asteroid Defense Simulator</h2>
+    <p>Click the incoming asteroids before time runs out! Score <strong>10 points</strong> to secure the sector.</p>
+    
+    <div class="game-hud">
+      <span>Score: <strong id="scoreDisplay">0</strong></span>
+      <span>Time Left: <strong id="timeDisplay">15</strong>s</span>
+      <button id="startGameBtn" class="btn-primary">Start Mission</button>
+    </div>
+
+    <div id="gameBoard" class="game-board">
+      <div id="asteroidTarget" class="asteroid hidden">☄️</div>
+      <p id="gameStatus" class="game-status">Press "Start Mission" to begin!</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Starlight Command &copy; 2026 | All Systems Nominal</p>
+  </footer>
+
+</body>
+</html>
