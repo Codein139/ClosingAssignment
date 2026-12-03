@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Starlight Command | Security Gate</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="gate-body">
+
+  <main class="gate-container">
+    <div class="gate-card">
+      <div class="badge-pulse">RESTRICTED ACCESS</div>
+      <h1>Starlight Command</h1>
+      <p>Enter the security clearance passcode to access deep-space telemetry.</p>
+      <p class="hint">Hint: <strong>cosmos2026</strong></p>
+
+      <form id="loginForm" class="gate-form">
+        <input type="password" id="passwordInput" placeholder="Enter Passcode..." required>
+        <button type="submit" class="btn-primary">Unlock Terminal</button>
+      </form>
+
+      <p id="errorMessage" class="error-text"></p>
+    </div>
+  </main>
+
+</body>
+</html>
