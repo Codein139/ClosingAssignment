@@ -1,0 +1,313 @@
+/* Reset & Base Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #0b0f19;
+  color: #f1f5f9;
+  line-height: 1.6;
+}
+
+/* Buttons */
+.btn-primary {
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(139, 92, 246, 0.4);
+}
+
+.btn-outline {
+  border: 1px solid #3b82f6;
+  padding: 6px 14px;
+  border-radius: 6px;
+  color: #60a5fa;
+  text-decoration: none;
+}
+
+/* =========================================
+   PAGE 1: THE GATE (LOGIN SCREEN)
+   ========================================= */
+.gate-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: radial-gradient(circle at center, #1e293b 0%, #0b0f19 100%);
+  padding: 20px;
+}
+
+.gate-card {
+  background: rgba(30, 41, 59, 0.85);
+  border: 1px solid #334155;
+  padding: 40px 30px;
+  border-radius: 16px;
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+.gate-card h1 {
+  margin: 15px 0 10px;
+  font-size: 2rem;
+}
+
+.hint {
+  margin: 10px 0 20px;
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+.gate-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.gate-form input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #475569;
+  background: #0f172a;
+  color: white;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.error-text {
+  color: #f87171;
+  margin-top: 15px;
+  font-weight: bold;
+  min-height: 24px;
+}
+
+/* Shake Animation for Wrong Password */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-8px); }
+  75% { transform: translateX(8px); }
+}
+
+.shake {
+  animation: shake 0.3s ease-in-out;
+}
+
+/* =========================================
+   PAGE 2: THE SHOWCASE
+   ========================================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 20px 8%;
+  background: #0f172a;
+  border-bottom: 1px solid #1e293b;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.navbar nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navbar nav a:not(.btn-outline) {
+  color: #cbd5e1;
+  text-decoration: none;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 60px 8%;
+  gap: 40px;
+}
+
+.hero-text {
+  flex: 1 1 350px;
+}
+
+.hero-text h1 {
+  font-size: 2.8rem;
+  margin: 15px 0;
+  line-height: 1.2;
+}
+
+.hero-visual {
+  flex: 1 1 250px;
+  display: flex;
+  justify-content: center;
+}
+
+/* ANIMATION 1: Pulsing Badge */
+.badge-pulse {
+  display: inline-block;
+  background: rgba(59, 130, 246, 0.2);
+  color: #60a5fa;
+  border: 1px solid #3b82f6;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  animation: pulseGlow 2s infinite;
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 5px rgba(59, 130, 246, 0.3); }
+  50% { box-shadow: 0 0 20px rgba(59, 130, 246, 0.9); }
+}
+
+/* ANIMATION 2: Floating Rocket & Rotating Orbit */
+.orbit-ring {
+  width: 200px;
+  height: 200px;
+  border: 2px dashed #3b82f6;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: spinOrbit 18s linear infinite;
+}
+
+.floating-rocket {
+  font-size: 4.5rem;
+  animation: floatRocket 3s ease-in-out infinite;
+}
+
+@keyframes spinOrbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes floatRocket {
+  0%, 100% { transform: translateY(0px) rotate(-45deg); }
+  50% { transform: translateY(-15px) rotate(-45deg); }
+}
+
+/* Cards Section & ANIMATION 3: Interactive Card Lift */
+.cards-section {
+  padding: 50px 8%;
+  background: #0f172a;
+}
+
+.cards-section h2, .game-section h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+.info-card {
+  background: #1e293b;
+  border-radius: 12px;
+  overflow: hidden;
+  flex: 1 1 280px;
+  max-width: 360px;
+  border: 1px solid #334155;
+  transition: transform 0.35s ease, border-color 0.35s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  border-color: #8b5cf6;
+}
+
+.info-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.info-card h3 {
+  padding: 15px 20px 5px;
+}
+
+.info-card p {
+  padding: 0 20px 20px;
+  color: #cbd5e1;
+  font-size: 0.95rem;
+}
+
+/* Mini-Game Section */
+.game-section {
+  padding: 60px 8%;
+  text-align: center;
+}
+
+.game-hud {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin: 20px auto;
+  font-size: 1.2rem;
+}
+
+.game-board {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+  height: 320px;
+  margin: 0 auto;
+  background: radial-gradient(circle, #1e293b, #090d16);
+  border: 2px solid #3b82f6;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.asteroid {
+  position: absolute;
+  font-size: 3rem;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.1s;
+}
+
+.asteroid:active {
+  transform: scale(0.8);
+}
+
+.hidden {
+  display: none;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #090d16;
+  color: #64748b;
+  font-size: 0.9rem;
+}
